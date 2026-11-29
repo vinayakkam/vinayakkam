@@ -17,10 +17,12 @@
 <img src="assets/section-projects.svg" width="100%" alt="02 Projects"/>
 
 <p align="center">
-<a href="https://github.com/vinayakkam/gitpilot"><img src="assets/project-gitpilot.svg" width="49%" alt="GitPilot"/></a>
-<a href="https://github.com/ANI-CPU-tech/LatchVerify"><img src="assets/project-latchverify.svg" width="49%" alt="LatchVerify"/></a>
-<a href="https://www.olittechnologies.co.in/bot/"><img src="assets/project-olit-bot.svg" width="49%" alt="OLIT Bot"/></a>
-<a href="https://github.com/vinayakkam/Project-Nexus"><img src="assets/project-olit-nexus.svg" width="49%" alt="OLIT Nexus"/></a>
+<a href="https://github.com/vinayakkam/gitpilot"><img src="assets/project-gitpilot.svg" width="49%" alt="GitPilot: desktop Git manager"/></a>
+<a href="https://github.com/vinayakkam/DropLink"><img src="assets/project-droplink.svg" width="49%" alt="DropLink: peer-to-peer file transfer"/></a>
+<a href="https://github.com/vinayakkam/TwilightOS"><img src="assets/project-twilightos.svg" width="49%" alt="TwilightOS: a calm, familiar desktop on Arch Linux"/></a>
+<a href="https://github.com/ANI-CPU-tech/LatchVerify"><img src="assets/project-latchverify.svg" width="49%" alt="LatchVerify: security proxy for MCP servers"/></a>
+<a href="https://www.olittechnologies.co.in/bot/"><img src="assets/project-olit-bot.svg" width="49%" alt="OLIT Bot: the Discord bot for space explorers"/></a>
+<a href="https://github.com/vinayakkam/Project-Nexus"><img src="assets/project-olit-nexus.svg" width="49%" alt="OLIT Nexus: self-hosted AI console"/></a>
 </p>
 
 <p align="center"><a href="https://github.com/vinayakkam?tab=repositories"><b>All repositories →</b></a></p>
