@@ -72,7 +72,7 @@ Also building **[Twilight](https://github.com/vinayakkam/twilight-desktop)**, a 
 <p align="center">
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,rust,java,html,css,react,tauri,flask,mysql&theme=dark" alt="Python, TypeScript, Rust, Java, HTML, CSS, React, Tauri, Flask, MySQL"/></a>
 <br/>
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,electron,qt,discord,docker,git,linux,arch,pycharm&theme=dark" alt="Node.js, Electron, Qt, Discord, Docker, Git, Linux, Arch, PyCharm"/></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go,nodejs,electron,qt,discord,docker,git,linux,arch,pycharm&theme=dark" alt="Go, Node.js, Electron, Qt, Discord, Docker, Git, Linux, Arch, PyCharm"/></a>
 </p>
 
 <img src="assets/section-stats.svg" width="100%" alt="05 GitHub Stats"/>
