@@ -186,6 +186,9 @@ PROJECTS = [
     ("gitpilot", "GitPilot", "v0.7.3",
      "Desktop Git manager. Stages single hunks or lines, reviews GitHub pull requests and explains "
      "Git errors in plain language.", ["Rust", "Tauri 2", "React"], "Windows + Linux · optional AI help"),
+    ("droplink", "DropLink", "v0.2.0",
+     "Peer-to-peer file transfer with a sci-fi pixel console. Over the LAN or across networks via "
+     "WebRTC; no server ever sees your files.", ["Go", "Tauri 2", "WebRTC"], "resumes dropped links · MIT"),
     ("latchverify", "LatchVerify", "v0.2.4",
      "Security proxy for MCP servers. Pins each tool's capabilities in a git-committed lockfile and "
      "blocks rug pulls.", ["TypeScript", "Node", "Electron"], "co-built with ANI-CPU-tech · MIT"),
