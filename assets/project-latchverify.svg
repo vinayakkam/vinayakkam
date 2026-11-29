@@ -4,7 +4,7 @@
 <path d="M12 28V12h16M412 12h16v16M12 172v16h16M412 188h16v-16" fill="none" stroke="#E03C3C" stroke-width="1.5" opacity=".7"/>
 <text x="28" y="44" fill="#E03C3C" font-size="12" font-weight="700">02</text>
 <text x="56" y="44" fill="#C9D1D9" font-size="18" font-weight="700">LatchVerify</text>
-<rect x="324" y="29" width="88" height="20" rx="10" fill="#161B22" stroke="#30363D"/><circle cx="334" cy="39" r="3" fill="#FF6B6B"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="373" y="43" fill="#C9D1D9" font-size="10" text-anchor="middle" letter-spacing=".5">PROTOTYPE</text>
+<rect x="344" y="29" width="68" height="20" rx="10" fill="#161B22" stroke="#30363D"/><circle cx="354" cy="39" r="3" fill="#FF6B6B"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="383" y="43" fill="#C9D1D9" font-size="10" text-anchor="middle" letter-spacing=".5">v0.2.4</text>
 <text x="28" y="78" fill="#8B949E" font-size="12">Security proxy for MCP servers. Pins each tool's</text>
 <text x="28" y="97" fill="#8B949E" font-size="12">capabilities in a git-committed lockfile and blocks</text>
 <text x="28" y="116" fill="#8B949E" font-size="12">rug pulls.</text>

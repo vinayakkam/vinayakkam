@@ -186,7 +186,7 @@ PROJECTS = [
     ("gitpilot", "GitPilot", "v0.7.3",
      "Desktop Git manager. Stages single hunks or lines, reviews GitHub pull requests and explains "
      "Git errors in plain language.", ["Rust", "Tauri 2", "React"], "Windows + Linux · optional AI help"),
-    ("latchverify", "LatchVerify", "PROTOTYPE",
+    ("latchverify", "LatchVerify", "v0.2.4",
      "Security proxy for MCP servers. Pins each tool's capabilities in a git-committed lockfile and "
      "blocks rug pulls.", ["TypeScript", "Node", "Electron"], "co-built with ANI-CPU-tech · MIT"),
     ("olit-bot", "OLIT Bot", "LIVE",
