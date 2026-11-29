@@ -183,9 +183,9 @@ def about():
 # (slug, name, status, description, tech, meta). Facts from each repo's README and olittechnologies.co.in.
 # README links LatchVerify to github.com/ANI-CPU-tech/LatchVerify (upstream), not the vinayakkam fork.
 PROJECTS = [
-    ("gitpilot", "GitPilot", "v0.5.1",
-     "Desktop Git manager. Shows exactly what changed, stages down to single lines and explains Git "
-     "errors in plain language.", ["Rust", "Tauri 2", "React"], "Windows + Linux · signed auto-updates"),
+    ("gitpilot", "GitPilot", "v0.7.3",
+     "Desktop Git manager. Stages single hunks or lines, reviews GitHub pull requests and explains "
+     "Git errors in plain language.", ["Rust", "Tauri 2", "React"], "Windows + Linux · optional AI help"),
     ("latchverify", "LatchVerify", "PROTOTYPE",
      "Security proxy for MCP servers. Pins each tool's capabilities in a git-committed lockfile and "
      "blocks rug pulls.", ["TypeScript", "Node", "Electron"], "co-built with ANI-CPU-tech · MIT"),
