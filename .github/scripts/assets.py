@@ -153,7 +153,7 @@ def about():
               for k, v in kv]
     lines.append([("    ", TEXT), ('"ships"'.ljust(11), TEXT), (": ", RED), ("[", MUTED),
                   ('"bots"', ACCENT), (", ", MUTED), ('"dev tools"', ACCENT), (", ", MUTED),
-                  ('"AI"', ACCENT), ("],", MUTED)])
+                  ('"desktops"', ACCENT), (", ", MUTED), ('"AI"', ACCENT), ("],", MUTED)])
     lines.append([("}", MUTED)])
     for i, segs in enumerate(lines):
         y = 88 + i * 23
