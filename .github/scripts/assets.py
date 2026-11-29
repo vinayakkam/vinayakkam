@@ -76,7 +76,7 @@ def hero():
              f'<tspan fill="{RED}">·</tspan> Founder of <tspan fill="{ACCENT}">OLIT Technologies</tspan></text>')
     b.append(f'<text x="40" y="232" fill="{MUTED}" font-size="14"><tspan fill="{RED}">$</tspan> cat now.txt</text>')
     b += typed_cycle(40, 262, ["I build bots, dev tools and AI experiences.",
-                               "Shipping GitPilot · OLIT Bot · LatchVerify",
+                               "Shipping GitPilot · DropLink · TwilightOS",
                                "BE Artificial Intelligence · Mangaluru, IN",
                                "Let's build something together."],
                      color=ACCENT)
