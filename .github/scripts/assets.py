@@ -76,7 +76,7 @@ def hero():
              f'<tspan fill="{RED}">·</tspan> Founder of <tspan fill="{ACCENT}">OLIT Technologies</tspan></text>')
     b.append(f'<text x="40" y="232" fill="{MUTED}" font-size="14"><tspan fill="{RED}">$</tspan> cat now.txt</text>')
     b += typed_cycle(40, 262, ["I build bots, dev tools and AI experiences.",
-                               "Shipping GitPilot · OLIT Bot · LatchVerify",
+                               "Shipping GitPilot · DropLink · TwilightOS",
                                "BE Artificial Intelligence · Mangaluru, IN",
                                "Let's build something together."],
                      color=ACCENT)
@@ -153,7 +153,7 @@ def about():
               for k, v in kv]
     lines.append([("    ", TEXT), ('"ships"'.ljust(11), TEXT), (": ", RED), ("[", MUTED),
                   ('"bots"', ACCENT), (", ", MUTED), ('"dev tools"', ACCENT), (", ", MUTED),
-                  ('"AI"', ACCENT), ("],", MUTED)])
+                  ('"desktops"', ACCENT), (", ", MUTED), ('"AI"', ACCENT), ("],", MUTED)])
     lines.append([("}", MUTED)])
     for i, segs in enumerate(lines):
         y = 88 + i * 23
@@ -163,8 +163,8 @@ def about():
     # Divider and right pane: projects.log, one entry at a time.
     b.append(f'<line x1="560" y1="64" x2="560" y2="{h - 20}" stroke="{BORDER}"/>')
     b.append(f'<text x="584" y="88" fill="{RED}" font-size="11" letter-spacing="2">// PROJECTS.LOG</text>')
-    log = [("GitPilot", "v0.5.1"), ("LatchVerify", "MCP proxy"), ("OLIT Bot", "live"),
-           ("OLIT Nexus", "local AI"), ("Twilight", "Hyprland")]
+    log = [("GitPilot", "v0.7.3"), ("DropLink", "P2P transfer"), ("TwilightOS", "Arch desktop"),
+           ("LatchVerify", "MCP proxy"), ("OLIT Bot", "live"), ("OLIT Nexus", "local AI")]
     for i, (name, tag) in enumerate(log):
         y = 120 + i * 28
         b.append(f'<g>{reveal(0.9 + i * 0.15, dx=-8)}'
@@ -183,10 +183,16 @@ def about():
 # (slug, name, status, description, tech, meta). Facts from each repo's README and olittechnologies.co.in.
 # README links LatchVerify to github.com/ANI-CPU-tech/LatchVerify (upstream), not the vinayakkam fork.
 PROJECTS = [
-    ("gitpilot", "GitPilot", "v0.5.1",
-     "Desktop Git manager. Shows exactly what changed, stages down to single lines and explains Git "
-     "errors in plain language.", ["Rust", "Tauri 2", "React"], "Windows + Linux · signed auto-updates"),
-    ("latchverify", "LatchVerify", "PROTOTYPE",
+    ("gitpilot", "GitPilot", "v0.7.3",
+     "Desktop Git manager. Stages single hunks or lines, reviews GitHub pull requests and explains "
+     "Git errors in plain language.", ["Rust", "Tauri 2", "React"], "Windows + Linux · optional AI help"),
+    ("droplink", "DropLink", "v0.2.0",
+     "Peer-to-peer file transfer with a sci-fi pixel console. Over the LAN or across networks via "
+     "WebRTC; no server ever sees your files.", ["Go", "Tauri 2", "WebRTC"], "resumes dropped links · MIT"),
+    ("twilightos", "TwilightOS", "ISO",
+     "A calm, familiar desktop on Arch Linux: KDE Plasma 6 with its own launcher, Settings app and "
+     "installer. Idles under 1 GB RAM.", ["QML", "KDE Plasma 6", "Arch"], "bootable ISO on GitHub Releases"),
+    ("latchverify", "LatchVerify", "v0.2.4",
      "Security proxy for MCP servers. Pins each tool's capabilities in a git-committed lockfile and "
      "blocks rug pulls.", ["TypeScript", "Node", "Electron"], "co-built with ANI-CPU-tech · MIT"),
     ("olit-bot", "OLIT Bot", "LIVE",
@@ -195,9 +201,6 @@ PROJECTS = [
     ("olit-nexus", "OLIT Nexus", "LOCAL",
      "Self-hosted AI console. Chat, attach PDFs, images or text, toggle web search. Runs entirely on "
      "your own machine.", ["Python", "Qwen2.5-Coder"], "no cloud · no billing"),
-    ("twilight", "Twilight", "DESKTOP",
-     "A Windows 11-style desktop for Hyprland: top bar, centred taskbar, Start menu, Settings app and "
-     "lock screen.", ["QML", "Quickshell", "Hyprland"], "Linux desktop shell"),
 ]
 
 
@@ -329,6 +332,6 @@ for _i, (_slug, _title, _tag) in enumerate(SECTIONS, 1):
 if __name__ == "__main__":
     os.makedirs(OUT_DIR, exist_ok=True)
     for name, fn in ASSETS.items():
-        with open(os.path.join(OUT_DIR, name), "w") as f:
+        with open(os.path.join(OUT_DIR, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(fn())
         print("wrote", os.path.join(OUT_DIR, name))

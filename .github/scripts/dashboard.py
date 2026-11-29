@@ -330,6 +330,6 @@ if __name__ == "__main__":
     else:
         stats = fetch(os.environ["GITHUB_TOKEN"])
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
-    with open(OUT, "w") as f:
+    with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write(render(stats))
     print(f"wrote {OUT}: rank {rank(stats)}")

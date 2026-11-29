@@ -17,14 +17,24 @@
 <img src="assets/section-projects.svg" width="100%" alt="02 Projects"/>
 
 <p align="center">
-<a href="https://github.com/vinayakkam/gitpilot"><img src="assets/project-gitpilot.svg" width="49%" alt="GitPilot"/></a>
-<a href="https://github.com/ANI-CPU-tech/LatchVerify"><img src="assets/project-latchverify.svg" width="49%" alt="LatchVerify"/></a>
-<a href="https://www.olittechnologies.co.in/bot/"><img src="assets/project-olit-bot.svg" width="49%" alt="OLIT Bot"/></a>
-<a href="https://github.com/vinayakkam/Project-Nexus"><img src="assets/project-olit-nexus.svg" width="49%" alt="OLIT Nexus"/></a>
-<a href="https://github.com/vinayakkam/twilight-desktop"><img src="assets/project-twilight.svg" width="49%" alt="Twilight"/></a>
+<a href="https://github.com/vinayakkam/gitpilot"><img src="assets/project-gitpilot.svg" width="49%" alt="GitPilot: desktop Git manager"/></a>
+<a href="https://github.com/vinayakkam/DropLink"><img src="assets/project-droplink.svg" width="49%" alt="DropLink: peer-to-peer file transfer"/></a>
+<a href="https://github.com/vinayakkam/TwilightOS"><img src="assets/project-twilightos.svg" width="49%" alt="TwilightOS: a calm, familiar desktop on Arch Linux"/></a>
+<a href="https://github.com/ANI-CPU-tech/LatchVerify"><img src="assets/project-latchverify.svg" width="49%" alt="LatchVerify: security proxy for MCP servers"/></a>
+<a href="https://www.olittechnologies.co.in/bot/"><img src="assets/project-olit-bot.svg" width="49%" alt="OLIT Bot: the Discord bot for space explorers"/></a>
+<a href="https://github.com/vinayakkam/Project-Nexus"><img src="assets/project-olit-nexus.svg" width="49%" alt="OLIT Nexus: self-hosted AI console"/></a>
 </p>
 
-<p align="center"><a href="https://github.com/vinayakkam?tab=repositories"><b>All repositories →</b></a></p>
+<div align="center">
+
+[![GitPilot release](https://img.shields.io/github/v/release/vinayakkam/gitpilot?style=flat-square&label=GitPilot&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/gitpilot/releases/latest)
+[![DropLink release](https://img.shields.io/github/v/release/vinayakkam/DropLink?style=flat-square&label=DropLink&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/DropLink/releases/latest)
+[![TwilightOS release](https://img.shields.io/github/v/release/vinayakkam/TwilightOS?style=flat-square&label=TwilightOS&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/TwilightOS/releases/latest)
+[![LatchVerify release](https://img.shields.io/github/v/release/ANI-CPU-tech/LatchVerify?style=flat-square&label=LatchVerify&labelColor=0D1117&color=E03C3C)](https://github.com/ANI-CPU-tech/LatchVerify/releases/latest)
+
+Also building **[Twilight](https://github.com/vinayakkam/twilight-desktop)**, a Windows 11-style desktop for Hyprland · **[All repositories →](https://github.com/vinayakkam?tab=repositories)**
+
+</div>
 
 <img src="assets/section-bot.svg" width="100%" alt="03 OLIT Bot"/>
 
@@ -62,7 +72,7 @@
 <p align="center">
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,rust,java,html,css,react,tauri,flask,mysql&theme=dark" alt="Python, TypeScript, Rust, Java, HTML, CSS, React, Tauri, Flask, MySQL"/></a>
 <br/>
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,electron,qt,discord,docker,git,linux,arch,pycharm&theme=dark" alt="Node.js, Electron, Qt, Discord, Docker, Git, Linux, Arch, PyCharm"/></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go,nodejs,electron,qt,discord,docker,git,linux,arch,pycharm&theme=dark" alt="Go, Node.js, Electron, Qt, Discord, Docker, Git, Linux, Arch, PyCharm"/></a>
 </p>
 
 <img src="assets/section-stats.svg" width="100%" alt="05 GitHub Stats"/>
