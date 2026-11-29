@@ -25,7 +25,16 @@
 <a href="https://github.com/vinayakkam/Project-Nexus"><img src="assets/project-olit-nexus.svg" width="49%" alt="OLIT Nexus: self-hosted AI console"/></a>
 </p>
 
-<p align="center"><a href="https://github.com/vinayakkam?tab=repositories"><b>All repositories →</b></a></p>
+<div align="center">
+
+[![GitPilot release](https://img.shields.io/github/v/release/vinayakkam/gitpilot?style=flat-square&label=GitPilot&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/gitpilot/releases/latest)
+[![DropLink release](https://img.shields.io/github/v/release/vinayakkam/DropLink?style=flat-square&label=DropLink&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/DropLink/releases/latest)
+[![TwilightOS release](https://img.shields.io/github/v/release/vinayakkam/TwilightOS?style=flat-square&label=TwilightOS&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/TwilightOS/releases/latest)
+[![LatchVerify release](https://img.shields.io/github/v/release/ANI-CPU-tech/LatchVerify?style=flat-square&label=LatchVerify&labelColor=0D1117&color=E03C3C)](https://github.com/ANI-CPU-tech/LatchVerify/releases/latest)
+
+**[All repositories →](https://github.com/vinayakkam?tab=repositories)**
+
+</div>
 
 <img src="assets/section-bot.svg" width="100%" alt="03 OLIT Bot"/>
 
