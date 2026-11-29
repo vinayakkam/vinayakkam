@@ -32,7 +32,7 @@
 [![TwilightOS release](https://img.shields.io/github/v/release/vinayakkam/TwilightOS?style=flat-square&label=TwilightOS&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/TwilightOS/releases/latest)
 [![LatchVerify release](https://img.shields.io/github/v/release/ANI-CPU-tech/LatchVerify?style=flat-square&label=LatchVerify&labelColor=0D1117&color=E03C3C)](https://github.com/ANI-CPU-tech/LatchVerify/releases/latest)
 
-**[All repositories →](https://github.com/vinayakkam?tab=repositories)**
+Also building **[Twilight](https://github.com/vinayakkam/twilight-desktop)**, a Windows 11-style desktop for Hyprland · **[All repositories →](https://github.com/vinayakkam?tab=repositories)**
 
 </div>
 
