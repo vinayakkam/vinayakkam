@@ -329,6 +329,6 @@ for _i, (_slug, _title, _tag) in enumerate(SECTIONS, 1):
 if __name__ == "__main__":
     os.makedirs(OUT_DIR, exist_ok=True)
     for name, fn in ASSETS.items():
-        with open(os.path.join(OUT_DIR, name), "w") as f:
+        with open(os.path.join(OUT_DIR, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(fn())
         print("wrote", os.path.join(OUT_DIR, name))
