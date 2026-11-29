@@ -189,6 +189,9 @@ PROJECTS = [
     ("droplink", "DropLink", "v0.2.0",
      "Peer-to-peer file transfer with a sci-fi pixel console. Over the LAN or across networks via "
      "WebRTC; no server ever sees your files.", ["Go", "Tauri 2", "WebRTC"], "resumes dropped links · MIT"),
+    ("twilightos", "TwilightOS", "ISO",
+     "A calm, familiar desktop on Arch Linux: KDE Plasma 6 with its own launcher, Settings app and "
+     "installer. Idles under 1 GB RAM.", ["QML", "KDE Plasma 6", "Arch"], "bootable ISO on GitHub Releases"),
     ("latchverify", "LatchVerify", "v0.2.4",
      "Security proxy for MCP servers. Pins each tool's capabilities in a git-committed lockfile and "
      "blocks rug pulls.", ["TypeScript", "Node", "Electron"], "co-built with ANI-CPU-tech · MIT"),
@@ -198,9 +201,6 @@ PROJECTS = [
     ("olit-nexus", "OLIT Nexus", "LOCAL",
      "Self-hosted AI console. Chat, attach PDFs, images or text, toggle web search. Runs entirely on "
      "your own machine.", ["Python", "Qwen2.5-Coder"], "no cloud · no billing"),
-    ("twilight", "Twilight", "DESKTOP",
-     "A Windows 11-style desktop for Hyprland: top bar, centred taskbar, Start menu, Settings app and "
-     "lock screen.", ["QML", "Quickshell", "Hyprland"], "Linux desktop shell"),
 ]
 
 

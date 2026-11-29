@@ -21,7 +21,6 @@
 <a href="https://github.com/ANI-CPU-tech/LatchVerify"><img src="assets/project-latchverify.svg" width="49%" alt="LatchVerify"/></a>
 <a href="https://www.olittechnologies.co.in/bot/"><img src="assets/project-olit-bot.svg" width="49%" alt="OLIT Bot"/></a>
 <a href="https://github.com/vinayakkam/Project-Nexus"><img src="assets/project-olit-nexus.svg" width="49%" alt="OLIT Nexus"/></a>
-<a href="https://github.com/vinayakkam/twilight-desktop"><img src="assets/project-twilight.svg" width="49%" alt="Twilight"/></a>
 </p>
 
 <p align="center"><a href="https://github.com/vinayakkam?tab=repositories"><b>All repositories →</b></a></p>
