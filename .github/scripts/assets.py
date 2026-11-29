@@ -163,8 +163,8 @@ def about():
     # Divider and right pane: projects.log, one entry at a time.
     b.append(f'<line x1="560" y1="64" x2="560" y2="{h - 20}" stroke="{BORDER}"/>')
     b.append(f'<text x="584" y="88" fill="{RED}" font-size="11" letter-spacing="2">// PROJECTS.LOG</text>')
-    log = [("GitPilot", "v0.5.1"), ("LatchVerify", "MCP proxy"), ("OLIT Bot", "live"),
-           ("OLIT Nexus", "local AI"), ("Twilight", "Hyprland")]
+    log = [("GitPilot", "v0.7.3"), ("DropLink", "P2P transfer"), ("TwilightOS", "Arch desktop"),
+           ("LatchVerify", "MCP proxy"), ("OLIT Bot", "live"), ("OLIT Nexus", "local AI")]
     for i, (name, tag) in enumerate(log):
         y = 120 + i * 28
         b.append(f'<g>{reveal(0.9 + i * 0.15, dx=-8)}'
