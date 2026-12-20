@@ -22,7 +22,7 @@
 <a href="https://github.com/vinayakkam/TwilightOS"><img src="assets/project-twilightos.svg" width="49%" alt="TwilightOS: a calm, familiar desktop on Arch Linux"/></a>
 <a href="https://github.com/ANI-CPU-tech/LatchVerify"><img src="assets/project-latchverify.svg" width="49%" alt="LatchVerify: security proxy for MCP servers"/></a>
 <a href="https://www.olittechnologies.co.in/bot/"><img src="assets/project-olit-bot.svg" width="49%" alt="OLIT Bot: the Discord bot for space explorers"/></a>
-<a href="https://github.com/vinayakkam/Project-Nexus"><img src="assets/project-olit-nexus.svg" width="49%" alt="OLIT Nexus: self-hosted AI console"/></a>
+<a href="https://github.com/kashish1809/PrivMeet"><img src="assets/project-privmeet.svg" width="49%" alt="PrivMeet: self-hosted AI meeting notes"/></a>
 </p>
 
 <div align="center">
@@ -31,6 +31,7 @@
 [![DropLink release](https://img.shields.io/github/v/release/vinayakkam/DropLink?style=flat-square&label=DropLink&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/DropLink/releases/latest)
 [![TwilightOS release](https://img.shields.io/github/v/release/vinayakkam/TwilightOS?style=flat-square&label=TwilightOS&labelColor=0D1117&color=E03C3C)](https://github.com/vinayakkam/TwilightOS/releases/latest)
 [![LatchVerify release](https://img.shields.io/github/v/release/ANI-CPU-tech/LatchVerify?style=flat-square&label=LatchVerify&labelColor=0D1117&color=E03C3C)](https://github.com/ANI-CPU-tech/LatchVerify/releases/latest)
+[![PrivMeet release](https://img.shields.io/github/v/release/kashish1809/PrivMeet?style=flat-square&label=PrivMeet&labelColor=0D1117&color=E03C3C)](https://github.com/kashish1809/PrivMeet/releases/latest)
 
 Also building **[Twilight](https://github.com/vinayakkam/twilight-desktop)**, a Windows 11-style desktop for Hyprland · **[All repositories →](https://github.com/vinayakkam?tab=repositories)**
 

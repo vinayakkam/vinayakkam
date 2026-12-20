@@ -164,7 +164,7 @@ def about():
     b.append(f'<line x1="560" y1="64" x2="560" y2="{h - 20}" stroke="{BORDER}"/>')
     b.append(f'<text x="584" y="88" fill="{RED}" font-size="11" letter-spacing="2">// PROJECTS.LOG</text>')
     log = [("GitPilot", "v0.7.3"), ("DropLink", "P2P transfer"), ("TwilightOS", "Arch desktop"),
-           ("LatchVerify", "MCP proxy"), ("OLIT Bot", "live"), ("OLIT Nexus", "local AI")]
+           ("LatchVerify", "MCP proxy"), ("OLIT Bot", "live"), ("PrivMeet", "meeting notes")]
     for i, (name, tag) in enumerate(log):
         y = 120 + i * 28
         b.append(f'<g>{reveal(0.9 + i * 0.15, dx=-8)}'
@@ -181,7 +181,8 @@ def about():
 
 
 # (slug, name, status, description, tech, meta). Facts from each repo's README and olittechnologies.co.in.
-# README links LatchVerify to github.com/ANI-CPU-tech/LatchVerify (upstream), not the vinayakkam fork.
+# README links LatchVerify to github.com/ANI-CPU-tech/LatchVerify (upstream), not the vinayakkam fork,
+# and PrivMeet to github.com/kashish1809/PrivMeet.
 PROJECTS = [
     ("gitpilot", "GitPilot", "v0.7.3",
      "Desktop Git manager. Stages single hunks or lines, reviews GitHub pull requests and explains "
@@ -198,9 +199,9 @@ PROJECTS = [
     ("olit-bot", "OLIT Bot", "LIVE",
      "The Discord bot for space explorers: 15+ games, Galaxy Explorer RPG, auto-moderation and a "
      "web dashboard.", ["Python", "discord.py"], "olittechnologies.co.in/bot"),
-    ("olit-nexus", "OLIT Nexus", "LOCAL",
-     "Self-hosted AI console. Chat, attach PDFs, images or text, toggle web search. Runs entirely on "
-     "your own machine.", ["Python", "Qwen2.5-Coder"], "no cloud · no billing"),
+    ("privmeet", "PrivMeet", "v0.1.8",
+     "Self-hosted AI meeting notes. Transcript with speaker labels, summary, action items and cited "
+     "Q&A; the audio never leaves your machine.", ["Rust", "React", "Tauri"], "co-built with kashish1809 · MIT"),
 ]
 
 
