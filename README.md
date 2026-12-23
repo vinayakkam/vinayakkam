@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/olittechnologies.co.in-0D1117?style=flat-square&logo=googlechrome&logoColor=E03C3C)](https://www.olittechnologies.co.in)
+[![Website](https://img.shields.io/badge/www.olittechnologies.co.in-0D1117?style=flat-square&logo=googlechrome&logoColor=E03C3C)](https://www.olittechnologies.co.in)
 [![Gmail](https://img.shields.io/badge/vinayakkamath2006@gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=E03C3C)](mailto:vinayakkamath2006@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&labelColor=0D1117)](https://www.linkedin.com/in/k-vinayakkamath-322a07218)
 [![Discord](https://img.shields.io/badge/Discord%20support-0D1117?style=flat-square&logo=discord&logoColor=E03C3C)](https://discord.gg/J8ByjCcm5U)
